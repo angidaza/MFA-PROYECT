@@ -1,0 +1,16 @@
+{
+  "estudiante": {
+    "password": "123456",
+    "mfaSecret": null,
+    "mfaEnabled": false,
+    "nombre": "Estudiante Demo",
+    "email": "estudiante@universidad.edu"
+  },
+  "angi": {
+    "password": "444444",
+    "mfaSecret": "OBWHWMCBNUUHERRUIATGWRBELAZEYKKD",
+    "mfaEnabled": true,
+    "nombre": "angi daza",
+    "email": "angii@gmail.com"
+  }
+}

@@ -1,0 +1,23 @@
+
+---
+
+# 📝 PASO 3: VERIFICAR QUE EL `package.json` ESTÉ CORRECTO
+
+Abre tu `package.json` y asegúrate de que tenga esto:
+
+```json
+{
+  "name": "mfa-proyecto",
+  "version": "1.0.0",
+  "description": "Autenticación Multifactor para infraestructura en la nube",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "speakeasy": "^2.0.0",
+    "qrcode": "^1.5.1"
+  }
+}

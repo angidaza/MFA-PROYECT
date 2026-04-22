@@ -1,0 +1,21 @@
+Dependencias (se pueden reinstalar con npm install)
+node_modules/
+package-lock.json
+
+Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+Archivos de entorno (si tuvieras)
+.env
+.env.local
+
+Editor
+.vscode/
+.idea/
+
+Backups
+*.bak
+backups/
